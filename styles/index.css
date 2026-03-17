@@ -1,0 +1,19 @@
+* {
+  box-sizing: content-box;
+}
+
+.container {
+  color: white;
+}
+
+.col {
+  background-color: darkblue;
+  border-color: aqua;
+}
+
+header {
+  align-self: center;
+  justify-self: center;
+}
+
+/*# sourceMappingURL=index.css.map */
